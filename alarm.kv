@@ -1,0 +1,35 @@
+BoxLayout:
+    orientation: 'vertical'
+    padding: 30
+    spacing: 25
+
+    canvas.before:
+        Color:
+            rgba: 0.1, 0.1, 0.15, 1
+        Rectangle:
+            pos: self.pos
+            size: self.size
+
+    Label:
+        id: lbl
+        text: "Alarm App"
+        font_size: 32
+        bold: True
+        color: 1, 1, 1, 1
+
+    TextInput:
+        id: user_input
+        hint_text: "Enter answer"
+        multiline: False
+        font_size: 24
+        size_hint_y: 0.2
+        background_color: 1, 1, 1, 1
+        foreground_color: 0, 0, 0, 1
+
+    Button:
+        text: "Submit"
+        font_size: 24
+        size_hint_y: 0.2
+        background_color: 0.2, 0.6, 1, 1
+        color: 1, 1, 1, 1
+        on_press: app.check_answer()
